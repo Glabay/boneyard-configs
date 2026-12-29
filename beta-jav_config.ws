@@ -1,7 +1,7 @@
-title=Blurite Alpha
+title=Boneyard
 adverturl=http://www.runescape.com/g=oldscape/bare_advert.ws
 codebase=http://168.149.231.247/
-cachedir=blurite
+cachedir=boneyard
 storebase=0
 initial_jar=gamepack_2506588.jar
 initial_class=client.class
@@ -50,7 +50,7 @@ param=4=1
 param=7=0
 param=13=.runescape.com
 param=18=
-param=25=239
+param=25=241
 param=5=1
 param=6=0
 param=2=https://payments.jagex.com/
@@ -68,3 +68,4 @@ param=22=https://auth.runescape.com/
 param=15=0
 param=12=255
 param=10=5
+param=29=365
